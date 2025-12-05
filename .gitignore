@@ -15,3 +15,5 @@ wheels/
 # IDE files
 .vscode/
 .idea/
+
+!data/movieRating.csv
